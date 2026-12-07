@@ -9,188 +9,157 @@
    {
     "code": "2",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "8",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#ceb789",
-    "group": "Оранжевые",
-    "marker": "731"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "c",
     "hex": "#9c7e55",
-    "group": "Коричневые",
-    "marker": "757"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#e8cfa1",
-    "group": "Телесные",
-    "marker": "BR-701"
+    "group": "Телесные"
    },
    {
     "code": "i",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "n",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "u",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "x",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "y",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    },
    {
     "code": "и",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "к",
     "hex": "#2c6d72",
-    "group": "Бирюзовые",
-    "marker": "695"
+    "group": "Бирюзовые"
    },
    {
     "code": "н",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "т",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "ч",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "э",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    }
   ],
   "11": [
@@ -202,170 +171,142 @@
    {
     "code": "2",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#fcbd79",
-    "group": "Оранжевые",
-    "marker": "649"
+    "group": "Оранжевые"
    },
    {
     "code": "n",
     "hex": "#6e512f",
-    "group": "Коричневые",
-    "marker": "DS-183"
+    "group": "Коричневые"
    },
    {
     "code": "p",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "s",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "x",
     "hex": "#bd9e91",
-    "group": "Оранжевые",
-    "marker": "630"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#5952a3",
-    "group": "Синие",
-    "marker": "742"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#2f2c5e",
-    "group": "Синие",
-    "marker": "607"
+    "group": "Синие"
    },
    {
     "code": "н",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    }
   ],
   "12": [
@@ -377,170 +318,142 @@
    {
     "code": "2",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#fcbd79",
-    "group": "Оранжевые",
-    "marker": "649"
+    "group": "Оранжевые"
    },
    {
     "code": "n",
     "hex": "#6e512f",
-    "group": "Коричневые",
-    "marker": "DS-183"
+    "group": "Коричневые"
    },
    {
     "code": "p",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "s",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "x",
     "hex": "#bd9e91",
-    "group": "Оранжевые",
-    "marker": "630"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#5952a3",
-    "group": "Синие",
-    "marker": "742"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#2f2c5e",
-    "group": "Синие",
-    "marker": "607"
+    "group": "Синие"
    },
    {
     "code": "н",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    }
   ],
   "13": [
@@ -552,188 +465,157 @@
    {
     "code": "2",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "4",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "a",
     "hex": "#9b543e",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "e",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#6e512f",
-    "group": "Коричневые",
-    "marker": "DS-183"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "s",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "z",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#2d7065",
-    "group": "Бирюзовые",
-    "marker": "609"
+    "group": "Бирюзовые"
    },
    {
     "code": "к",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "н",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "т",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "ч",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "э",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    }
   ],
   "14": [
@@ -745,188 +627,157 @@
    {
     "code": "2",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "4",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "a",
     "hex": "#9b543e",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "e",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#6e512f",
-    "group": "Коричневые",
-    "marker": "DS-183"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "s",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "z",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#2d7065",
-    "group": "Бирюзовые",
-    "marker": "609"
+    "group": "Бирюзовые"
    },
    {
     "code": "к",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "н",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "т",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "ч",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "э",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    }
   ],
   "15": [
@@ -938,146 +789,122 @@
    {
     "code": "2",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "3",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "4",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "6",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "7",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#232e25",
-    "group": "Зелёные",
-    "marker": "791"
+    "group": "Зелёные"
    },
    {
     "code": "9",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "0",
     "hex": "#f9b3a3",
-    "group": "Красные",
-    "marker": "CS-146"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "b",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "c",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "d",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "n",
     "hex": "#df707f",
-    "group": "Красные",
-    "marker": "711"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#f58f8d",
-    "group": "Красные",
-    "marker": "677"
+    "group": "Красные"
    },
    {
     "code": "s",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "u",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "x",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    }
   ],
   "16": [
@@ -1089,176 +916,147 @@
    {
     "code": "2",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#b9bdc2",
-    "group": "Серые",
-    "marker": "804"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "7",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "9",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "b",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "c",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#9a97b2",
-    "group": "Синие",
-    "marker": "826"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#57729f",
-    "group": "Синие",
-    "marker": "749"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#adb6ba",
-    "group": "Серые",
-    "marker": "GB-402"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "q",
     "hex": "#d7cae4",
-    "group": "Фиолетовые",
-    "marker": "744"
+    "group": "Фиолетовые"
    },
    {
     "code": "r",
     "hex": "#df663e",
-    "group": "Красные",
-    "marker": "785"
+    "group": "Красные"
    },
    {
     "code": "s",
     "hex": "#57785c",
-    "group": "Зелёные",
-    "marker": "792"
+    "group": "Зелёные"
    },
    {
     "code": "u",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "x",
     "hex": "#ab4c33",
-    "group": "Красные",
-    "marker": "784"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    },
    {
     "code": "z",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#a9c2a1",
-    "group": "Зелёные",
-    "marker": "775"
+    "group": "Зелёные"
    },
    {
     "code": "к",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "т",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    }
   ],
   "17": [
@@ -1270,152 +1068,127 @@
    {
     "code": "2",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "3",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "4",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "7",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "a",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#b1ac8f",
-    "group": "Жёлтые",
-    "marker": "GB-408"
+    "group": "Жёлтые"
    },
    {
     "code": "c",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "p",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "r",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#ffebae",
-    "group": "Оранжевые",
-    "marker": "683"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "x",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "z",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    }
   ],
   "18": [
@@ -1427,158 +1200,132 @@
    {
     "code": "2",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "3",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "4",
     "hex": "#ebc2af",
-    "group": "Телесные",
-    "marker": "CS-144"
+    "group": "Телесные"
    },
    {
     "code": "5",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "6",
     "hex": "#823f4e",
-    "group": "Красные",
-    "marker": "705"
+    "group": "Красные"
    },
    {
     "code": "7",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#b1795d",
-    "group": "Коричневые",
-    "marker": "CS-509"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "0",
     "hex": "#dba281",
-    "group": "Оранжевые",
-    "marker": "CS-148"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#5b2520",
-    "group": "Красные",
-    "marker": "780"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#a14654",
-    "group": "Красные",
-    "marker": "PC-808"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#f6905f",
-    "group": "Оранжевые",
-    "marker": "663"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#ab4c33",
-    "group": "Красные",
-    "marker": "784"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "n",
     "hex": "#faaf77",
-    "group": "Оранжевые",
-    "marker": "CS-507"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#9b543e",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#d1c3b7",
-    "group": "Телесные",
-    "marker": "771"
+    "group": "Телесные"
    },
    {
     "code": "r",
     "hex": "#945836",
-    "group": "Коричневые",
-    "marker": "DS-185"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#f7ea8c",
-    "group": "Жёлтые",
-    "marker": "733"
+    "group": "Жёлтые"
    },
    {
     "code": "u",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "y",
     "hex": "#e6d7be",
-    "group": "Телесные",
-    "marker": "738"
+    "group": "Телесные"
    },
    {
     "code": "z",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "и",
     "hex": "#3c8d6b",
-    "group": "Зелёные",
-    "marker": "728"
+    "group": "Зелёные"
    }
   ],
   "19": [
@@ -1590,146 +1337,122 @@
    {
     "code": "2",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "3",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "0",
     "hex": "#d3c3ac",
-    "group": "Телесные",
-    "marker": "753"
+    "group": "Телесные"
    },
    {
     "code": "a",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "c",
     "hex": "#ffebae",
-    "group": "Оранжевые",
-    "marker": "683"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#61c8d2",
-    "group": "Бирюзовые",
-    "marker": "819"
+    "group": "Бирюзовые"
    },
    {
     "code": "q",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "s",
     "hex": "#8bd3dd",
-    "group": "Бирюзовые",
-    "marker": "628"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "x",
     "hex": "#a2b870",
-    "group": "Зелёные",
-    "marker": "640"
+    "group": "Зелёные"
    },
    {
     "code": "y",
     "hex": "#57729f",
-    "group": "Синие",
-    "marker": "749"
+    "group": "Синие"
    }
   ],
   "2": [
@@ -1741,86 +1464,72 @@
    {
     "code": "2",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "7",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "8",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "9",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "c",
     "hex": "#7ba8b9",
-    "group": "Бирюзовые",
-    "marker": "681"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    }
   ],
   "20": [
@@ -1832,188 +1541,157 @@
    {
     "code": "2",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "6",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "b",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "c",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#9e8dc3",
-    "group": "Фиолетовые",
-    "marker": "635"
+    "group": "Фиолетовые"
    },
    {
     "code": "e",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#51a46c",
-    "group": "Зелёные",
-    "marker": "668"
+    "group": "Зелёные"
    },
    {
     "code": "p",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "q",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#a4d6ac",
-    "group": "Зелёные",
-    "marker": "627"
+    "group": "Зелёные"
    },
    {
     "code": "s",
     "hex": "#b8b399",
-    "group": "Жёлтые",
-    "marker": "GB-409"
+    "group": "Жёлтые"
    },
    {
     "code": "u",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "v",
     "hex": "#72c59a",
-    "group": "Зелёные",
-    "marker": "685"
+    "group": "Зелёные"
    },
    {
     "code": "x",
     "hex": "#faf389",
-    "group": "Жёлтые",
-    "marker": "766"
+    "group": "Жёлтые"
    },
    {
     "code": "y",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "к",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "н",
     "hex": "#4eb3a4",
-    "group": "Бирюзовые",
-    "marker": "602"
+    "group": "Бирюзовые"
    },
    {
     "code": "т",
     "hex": "#3a99a3",
-    "group": "Бирюзовые",
-    "marker": "799"
+    "group": "Бирюзовые"
    },
    {
     "code": "ч",
     "hex": "#967ab8",
-    "group": "Фиолетовые",
-    "marker": "699"
+    "group": "Фиолетовые"
    },
    {
     "code": "э",
     "hex": "#98569d",
-    "group": "Розовые",
-    "marker": "833"
+    "group": "Розовые"
    }
   ],
   "21": [
@@ -2025,188 +1703,157 @@
    {
     "code": "2",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    },
    {
     "code": "3",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#a2b870",
-    "group": "Зелёные",
-    "marker": "640"
+    "group": "Зелёные"
    },
    {
     "code": "7",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "0",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "a",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "b",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "c",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "i",
     "hex": "#979c6a",
-    "group": "Жёлтые",
-    "marker": "637"
+    "group": "Жёлтые"
    },
    {
     "code": "n",
     "hex": "#5b2520",
-    "group": "Красные",
-    "marker": "780"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    },
    {
     "code": "r",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#2d7065",
-    "group": "Бирюзовые",
-    "marker": "609"
+    "group": "Бирюзовые"
    },
    {
     "code": "v",
     "hex": "#ffd289",
-    "group": "Оранжевые",
-    "marker": "702"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#deb257",
-    "group": "Оранжевые",
-    "marker": "814"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#9b543e",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "н",
     "hex": "#bfd95d",
-    "group": "Зелёные",
-    "marker": "727"
+    "group": "Зелёные"
    },
    {
     "code": "т",
     "hex": "#fcd3c5",
-    "group": "Красные",
-    "marker": "721"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#a45396",
-    "group": "Розовые",
-    "marker": "666"
+    "group": "Розовые"
    },
    {
     "code": "э",
     "hex": "#f17e91",
-    "group": "Красные",
-    "marker": "612"
+    "group": "Красные"
    }
   ],
   "22": [
@@ -2218,182 +1865,152 @@
    {
     "code": "2",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "6",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#173e41",
-    "group": "Бирюзовые",
-    "marker": "797"
+    "group": "Бирюзовые"
    },
    {
     "code": "a",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "c",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "d",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "n",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "p",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "r",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    },
    {
     "code": "y",
     "hex": "#823f4e",
-    "group": "Красные",
-    "marker": "705"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "и",
     "hex": "#a49148",
-    "group": "Жёлтые",
-    "marker": "812"
+    "group": "Жёлтые"
    },
    {
     "code": "к",
     "hex": "#f7ea8c",
-    "group": "Жёлтые",
-    "marker": "733"
+    "group": "Жёлтые"
    },
    {
     "code": "н",
     "hex": "#b8b399",
-    "group": "Жёлтые",
-    "marker": "GB-409"
+    "group": "Жёлтые"
    },
    {
     "code": "т",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "ч",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    }
   ],
   "23": [
@@ -2405,188 +2022,157 @@
    {
     "code": "2",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#4d5129",
-    "group": "Жёлтые",
-    "marker": "790"
+    "group": "Жёлтые"
    },
    {
     "code": "6",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "8",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "b",
     "hex": "#474229",
-    "group": "Жёлтые",
-    "marker": "789"
+    "group": "Жёлтые"
    },
    {
     "code": "c",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "d",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "n",
     "hex": "#a2b870",
-    "group": "Зелёные",
-    "marker": "640"
+    "group": "Зелёные"
    },
    {
     "code": "p",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#f7ef6a",
-    "group": "Жёлтые",
-    "marker": "765"
+    "group": "Жёлтые"
    },
    {
     "code": "s",
     "hex": "#dba281",
-    "group": "Оранжевые",
-    "marker": "CS-148"
+    "group": "Оранжевые"
    },
    {
     "code": "u",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "v",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#df663e",
-    "group": "Красные",
-    "marker": "785"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#575e65",
-    "group": "Серые",
-    "marker": "750"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "н",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "ч",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "э",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    }
   ],
   "24": [
@@ -2598,188 +2184,157 @@
    {
     "code": "2",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "3",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "4",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "5",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "7",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#a4d6ac",
-    "group": "Зелёные",
-    "marker": "627"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#e2a775",
-    "group": "Оранжевые",
-    "marker": "BR-704"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#ceb789",
-    "group": "Оранжевые",
-    "marker": "731"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#b3824f",
-    "group": "Коричневые",
-    "marker": "644"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#d2c6a9",
-    "group": "Телесные",
-    "marker": "BR-702"
+    "group": "Телесные"
    },
    {
     "code": "n",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "p",
     "hex": "#c0ae61",
-    "group": "Жёлтые",
-    "marker": "811"
+    "group": "Жёлтые"
    },
    {
     "code": "q",
     "hex": "#f9f8cc",
-    "group": "Жёлтые",
-    "marker": "CS-141"
+    "group": "Жёлтые"
    },
    {
     "code": "r",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "s",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "v",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "x",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "y",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#f7ea8c",
-    "group": "Жёлтые",
-    "marker": "733"
+    "group": "Жёлтые"
    },
    {
     "code": "т",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "ч",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "э",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    }
   ],
   "25": [
@@ -2791,116 +2346,97 @@
    {
     "code": "2",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "5",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "b",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#f16a79",
-    "group": "Красные",
-    "marker": "713"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    }
   ],
   "26": [
@@ -2912,170 +2448,142 @@
    {
     "code": "2",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "4",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "7",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "8",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "9",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "b",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "c",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "i",
     "hex": "#9fc0c1",
-    "group": "Бирюзовые",
-    "marker": "768"
+    "group": "Бирюзовые"
    },
    {
     "code": "n",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#8bd3dd",
-    "group": "Бирюзовые",
-    "marker": "628"
+    "group": "Бирюзовые"
    },
    {
     "code": "r",
     "hex": "#886fb1",
-    "group": "Фиолетовые",
-    "marker": "623"
+    "group": "Фиолетовые"
    },
    {
     "code": "s",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#d8d7b9",
-    "group": "Жёлтые",
-    "marker": "646"
+    "group": "Жёлтые"
    },
    {
     "code": "v",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    },
    {
     "code": "и",
     "hex": "#f17e91",
-    "group": "Красные",
-    "marker": "612"
+    "group": "Красные"
    },
    {
     "code": "к",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "н",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    }
   ],
   "27": [
@@ -3087,182 +2595,152 @@
    {
     "code": "2",
     "hex": "#ac9bcb",
-    "group": "Фиолетовые",
-    "marker": "698"
+    "group": "Фиолетовые"
    },
    {
     "code": "3",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "7",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "b",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "e",
     "hex": "#f16a79",
-    "group": "Красные",
-    "marker": "713"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#8791c7",
-    "group": "Синие",
-    "marker": "629"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#379eba",
-    "group": "Бирюзовые",
-    "marker": "722"
+    "group": "Бирюзовые"
    },
    {
     "code": "p",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "s",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#61c8d2",
-    "group": "Бирюзовые",
-    "marker": "819"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#df707f",
-    "group": "Красные",
-    "marker": "711"
+    "group": "Красные"
    },
    {
     "code": "к",
     "hex": "#d7cae4",
-    "group": "Фиолетовые",
-    "marker": "744"
+    "group": "Фиолетовые"
    },
    {
     "code": "н",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "т",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "ч",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    }
   ],
   "28": [
@@ -3274,182 +2752,152 @@
    {
     "code": "2",
     "hex": "#ac9bcb",
-    "group": "Фиолетовые",
-    "marker": "698"
+    "group": "Фиолетовые"
    },
    {
     "code": "3",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "7",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "b",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "d",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "e",
     "hex": "#f16a79",
-    "group": "Красные",
-    "marker": "713"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#8791c7",
-    "group": "Синие",
-    "marker": "629"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#379eba",
-    "group": "Бирюзовые",
-    "marker": "722"
+    "group": "Бирюзовые"
    },
    {
     "code": "p",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "s",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#61c8d2",
-    "group": "Бирюзовые",
-    "marker": "819"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#df707f",
-    "group": "Красные",
-    "marker": "711"
+    "group": "Красные"
    },
    {
     "code": "к",
     "hex": "#d7cae4",
-    "group": "Фиолетовые",
-    "marker": "744"
+    "group": "Фиолетовые"
    },
    {
     "code": "н",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "т",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "ч",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    }
   ],
   "29": [
@@ -3461,188 +2909,157 @@
    {
     "code": "2",
     "hex": "#d1c3b7",
-    "group": "Телесные",
-    "marker": "771"
+    "group": "Телесные"
    },
    {
     "code": "3",
     "hex": "#a18577",
-    "group": "Коричневые",
-    "marker": "754"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "7",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#505794",
-    "group": "Синие",
-    "marker": "828"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#7ba8b9",
-    "group": "Бирюзовые",
-    "marker": "681"
+    "group": "Бирюзовые"
    },
    {
     "code": "a",
     "hex": "#deb257",
-    "group": "Оранжевые",
-    "marker": "814"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "d",
     "hex": "#f4b9c5",
-    "group": "Красные",
-    "marker": "873"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "i",
     "hex": "#ac9bcb",
-    "group": "Фиолетовые",
-    "marker": "698"
+    "group": "Фиолетовые"
    },
    {
     "code": "n",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "q",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "r",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "s",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "u",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "v",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "x",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "y",
     "hex": "#f38cb6",
-    "group": "Розовые",
-    "marker": "655"
+    "group": "Розовые"
    },
    {
     "code": "z",
     "hex": "#f4a132",
-    "group": "Оранжевые",
-    "marker": "786"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#823f4e",
-    "group": "Красные",
-    "marker": "705"
+    "group": "Красные"
    },
    {
     "code": "к",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "т",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "э",
     "hex": "#fdbb57",
-    "group": "Оранжевые",
-    "marker": "802"
+    "group": "Оранжевые"
    }
   ],
   "3": [
@@ -3654,188 +3071,157 @@
    {
     "code": "2",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "4",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "5",
     "hex": "#72c59a",
-    "group": "Зелёные",
-    "marker": "685"
+    "group": "Зелёные"
    },
    {
     "code": "6",
     "hex": "#7eac8f",
-    "group": "Зелёные",
-    "marker": "641"
+    "group": "Зелёные"
    },
    {
     "code": "7",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "8",
     "hex": "#2d7065",
-    "group": "Бирюзовые",
-    "marker": "609"
+    "group": "Бирюзовые"
    },
    {
     "code": "9",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#57785c",
-    "group": "Зелёные",
-    "marker": "792"
+    "group": "Зелёные"
    },
    {
     "code": "a",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "c",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "d",
     "hex": "#56846e",
-    "group": "Зелёные",
-    "marker": "622"
+    "group": "Зелёные"
    },
    {
     "code": "e",
     "hex": "#45392d",
-    "group": "Коричневые",
-    "marker": "BR-708"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "n",
     "hex": "#3c8d6b",
-    "group": "Зелёные",
-    "marker": "728"
+    "group": "Зелёные"
    },
    {
     "code": "p",
     "hex": "#977659",
-    "group": "Коричневые",
-    "marker": "BR-705"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#474229",
-    "group": "Жёлтые",
-    "marker": "789"
+    "group": "Жёлтые"
    },
    {
     "code": "r",
     "hex": "#94d2bb",
-    "group": "Зелёные",
-    "marker": "737"
+    "group": "Зелёные"
    },
    {
     "code": "s",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#3a387b",
-    "group": "Синие",
-    "marker": "743"
+    "group": "Синие"
    },
    {
     "code": "v",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "x",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "y",
     "hex": "#272150",
-    "group": "Синие",
-    "marker": "678"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "н",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "т",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#6d9245",
-    "group": "Зелёные",
-    "marker": "682"
+    "group": "Зелёные"
    },
    {
     "code": "э",
     "hex": "#324329",
-    "group": "Зелёные",
-    "marker": "697"
+    "group": "Зелёные"
    }
   ],
   "30": [
@@ -3847,146 +3233,122 @@
    {
     "code": "2",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "7",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "8",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "a",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "b",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "d",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#d8d7b9",
-    "group": "Жёлтые",
-    "marker": "646"
+    "group": "Жёлтые"
    },
    {
     "code": "i",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "p",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "q",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "r",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "u",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "v",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "y",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    }
   ],
   "31": [
@@ -3998,158 +3360,132 @@
    {
     "code": "2",
     "hex": "#272150",
-    "group": "Синие",
-    "marker": "678"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#5952a3",
-    "group": "Синие",
-    "marker": "742"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "5",
     "hex": "#142743",
-    "group": "Синие",
-    "marker": "824"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "7",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "8",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "9",
     "hex": "#51a46c",
-    "group": "Зелёные",
-    "marker": "668"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "d",
     "hex": "#78b662",
-    "group": "Зелёные",
-    "marker": "665"
+    "group": "Зелёные"
    },
    {
     "code": "e",
     "hex": "#0c142e",
-    "group": "Чёрные",
-    "marker": "764"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "n",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#854185",
-    "group": "Розовые",
-    "marker": "726"
+    "group": "Розовые"
    },
    {
     "code": "q",
     "hex": "#98569d",
-    "group": "Розовые",
-    "marker": "833"
+    "group": "Розовые"
    },
    {
     "code": "r",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "s",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "v",
     "hex": "#79483a",
-    "group": "Красные",
-    "marker": "869"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "z",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "и",
     "hex": "#8791c7",
-    "group": "Синие",
-    "marker": "629"
+    "group": "Синие"
    }
   ],
   "32": [
@@ -4161,158 +3497,132 @@
    {
     "code": "2",
     "hex": "#0c142e",
-    "group": "Чёрные",
-    "marker": "764"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#5952a3",
-    "group": "Синие",
-    "marker": "742"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#272150",
-    "group": "Синие",
-    "marker": "678"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#2f2c5e",
-    "group": "Синие",
-    "marker": "607"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "7",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "a",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "b",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "c",
     "hex": "#379eba",
-    "group": "Бирюзовые",
-    "marker": "722"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "e",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#823f4e",
-    "group": "Красные",
-    "marker": "705"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "s",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "u",
     "hex": "#57785c",
-    "group": "Зелёные",
-    "marker": "792"
+    "group": "Зелёные"
    },
    {
     "code": "v",
     "hex": "#72ac4d",
-    "group": "Зелёные",
-    "marker": "687"
+    "group": "Зелёные"
    },
    {
     "code": "x",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#e5554e",
-    "group": "Красные",
-    "marker": "605"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    }
   ],
   "33": [
@@ -4324,158 +3634,132 @@
    {
     "code": "2",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#45392d",
-    "group": "Коричневые",
-    "marker": "BR-708"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "7",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#ffe1b5",
-    "group": "Оранжевые",
-    "marker": "701"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "a",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "d",
     "hex": "#dba281",
-    "group": "Оранжевые",
-    "marker": "CS-148"
+    "group": "Оранжевые"
    },
    {
     "code": "e",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "i",
     "hex": "#b1795d",
-    "group": "Коричневые",
-    "marker": "CS-509"
+    "group": "Коричневые"
    },
    {
     "code": "n",
     "hex": "#f4ce94",
-    "group": "Оранжевые",
-    "marker": "717"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "r",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "u",
     "hex": "#977659",
-    "group": "Коричневые",
-    "marker": "BR-705"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#f7ea8c",
-    "group": "Жёлтые",
-    "marker": "733"
+    "group": "Жёлтые"
    },
    {
     "code": "y",
     "hex": "#f26938",
-    "group": "Красные",
-    "marker": "782"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#f89a50",
-    "group": "Оранжевые",
-    "marker": "604"
+    "group": "Оранжевые"
    }
   ],
   "34": [
@@ -4487,176 +3771,147 @@
    {
     "code": "2",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "4",
     "hex": "#5b2520",
-    "group": "Красные",
-    "marker": "780"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#ab4c33",
-    "group": "Красные",
-    "marker": "784"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#e26830",
-    "group": "Оранжевые",
-    "marker": "632"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "c",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "d",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "n",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "r",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "s",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "v",
     "hex": "#74afd9",
-    "group": "Синие",
-    "marker": "689"
+    "group": "Синие"
    },
    {
     "code": "x",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#fdbb57",
-    "group": "Оранжевые",
-    "marker": "802"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#f4a132",
-    "group": "Оранжевые",
-    "marker": "786"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "т",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    }
   ],
   "35": [
@@ -4668,170 +3923,142 @@
    {
     "code": "2",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "5",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#78905c",
-    "group": "Зелёные",
-    "marker": "741"
+    "group": "Зелёные"
    },
    {
     "code": "7",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#664b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#b7d786",
-    "group": "Зелёные",
-    "marker": "735"
+    "group": "Зелёные"
    },
    {
     "code": "b",
     "hex": "#deb257",
-    "group": "Оранжевые",
-    "marker": "814"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#ab4c33",
-    "group": "Красные",
-    "marker": "784"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#979c6a",
-    "group": "Жёлтые",
-    "marker": "637"
+    "group": "Жёлтые"
    },
    {
     "code": "q",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#977659",
-    "group": "Коричневые",
-    "marker": "BR-705"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#5b2520",
-    "group": "Красные",
-    "marker": "780"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "н",
     "hex": "#f2b181",
-    "group": "Оранжевые",
-    "marker": "CS-145"
+    "group": "Оранжевые"
    }
   ],
   "36": [
@@ -4843,152 +4070,127 @@
    {
     "code": "2",
     "hex": "#ffd289",
-    "group": "Оранжевые",
-    "marker": "702"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#ebc585",
-    "group": "Телесные",
-    "marker": "CS-143"
+    "group": "Телесные"
    },
    {
     "code": "4",
     "hex": "#ffd392",
-    "group": "Оранжевые",
-    "marker": "684"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#664b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#e8cfa1",
-    "group": "Телесные",
-    "marker": "BR-701"
+    "group": "Телесные"
    },
    {
     "code": "9",
     "hex": "#fcbd79",
-    "group": "Оранжевые",
-    "marker": "649"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#977659",
-    "group": "Коричневые",
-    "marker": "BR-705"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "b",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "c",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#9b543f",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "q",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "s",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#c3bfac",
-    "group": "Жёлтые",
-    "marker": "853"
+    "group": "Жёлтые"
    },
    {
     "code": "x",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#4eb3a4",
-    "group": "Бирюзовые",
-    "marker": "602"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#3a99a3",
-    "group": "Бирюзовые",
-    "marker": "799"
+    "group": "Бирюзовые"
    }
   ],
   "37": [
@@ -5000,158 +4202,132 @@
    {
     "code": "2",
     "hex": "#94d2bb",
-    "group": "Зелёные",
-    "marker": "737"
+    "group": "Зелёные"
    },
    {
     "code": "3",
     "hex": "#57785c",
-    "group": "Зелёные",
-    "marker": "792"
+    "group": "Зелёные"
    },
    {
     "code": "4",
     "hex": "#a4d6ac",
-    "group": "Зелёные",
-    "marker": "627"
+    "group": "Зелёные"
    },
    {
     "code": "5",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#c3e3ca",
-    "group": "Зелёные",
-    "marker": "809"
+    "group": "Зелёные"
    },
    {
     "code": "7",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "8",
     "hex": "#79483a",
-    "group": "Красные",
-    "marker": "869"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "0",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "a",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "c",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "d",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#85a599",
-    "group": "Зелёные",
-    "marker": "690"
+    "group": "Зелёные"
    },
    {
     "code": "i",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "p",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "r",
     "hex": "#dcc178",
-    "group": "Оранжевые",
-    "marker": "645"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#9c7e55",
-    "group": "Коричневые",
-    "marker": "757"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    }
   ],
   "38": [
@@ -5163,188 +4339,157 @@
    {
     "code": "2",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "3",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "4",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#a9c2a1",
-    "group": "Зелёные",
-    "marker": "775"
+    "group": "Зелёные"
    },
    {
     "code": "6",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#a4d6ac",
-    "group": "Зелёные",
-    "marker": "627"
+    "group": "Зелёные"
    },
    {
     "code": "8",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "9",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "0",
     "hex": "#7eac8f",
-    "group": "Зелёные",
-    "marker": "641"
+    "group": "Зелёные"
    },
    {
     "code": "a",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "b",
     "hex": "#e6efc1",
-    "group": "Зелёные",
-    "marker": "730"
+    "group": "Зелёные"
    },
    {
     "code": "c",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "d",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "n",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "p",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "q",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "s",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "x",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "z",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "к",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#d8d7b9",
-    "group": "Жёлтые",
-    "marker": "646"
+    "group": "Жёлтые"
    },
    {
     "code": "ч",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "э",
     "hex": "#a45396",
-    "group": "Розовые",
-    "marker": "666"
+    "group": "Розовые"
    }
   ],
   "39": [
@@ -5356,188 +4501,157 @@
    {
     "code": "2",
     "hex": "#886fb1",
-    "group": "Фиолетовые",
-    "marker": "623"
+    "group": "Фиолетовые"
    },
    {
     "code": "3",
     "hex": "#505794",
-    "group": "Синие",
-    "marker": "828"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#967ab8",
-    "group": "Фиолетовые",
-    "marker": "699"
+    "group": "Фиолетовые"
    },
    {
     "code": "5",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "6",
     "hex": "#9e8dc3",
-    "group": "Фиолетовые",
-    "marker": "635"
+    "group": "Фиолетовые"
    },
    {
     "code": "7",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#101535",
-    "group": "Чёрные",
-    "marker": "763"
+    "group": "Чёрные"
    },
    {
     "code": "a",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#b6a4ba",
-    "group": "Фиолетовые",
-    "marker": "825"
+    "group": "Фиолетовые"
    },
    {
     "code": "c",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "d",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#b9bdc2",
-    "group": "Серые",
-    "marker": "804"
+    "group": "Серые"
    },
    {
     "code": "i",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "n",
     "hex": "#3a387b",
-    "group": "Синие",
-    "marker": "743"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "r",
     "hex": "#8791c7",
-    "group": "Синие",
-    "marker": "629"
+    "group": "Синие"
    },
    {
     "code": "s",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#9a97b2",
-    "group": "Синие",
-    "marker": "826"
+    "group": "Синие"
    },
    {
     "code": "v",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "x",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "y",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "z",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#72ac4d",
-    "group": "Зелёные",
-    "marker": "687"
+    "group": "Зелёные"
    },
    {
     "code": "т",
     "hex": "#366a39",
-    "group": "Зелёные",
-    "marker": "676"
+    "group": "Зелёные"
    },
    {
     "code": "ч",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "э",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    }
   ],
   "40": [
@@ -5549,140 +4663,117 @@
    {
     "code": "2",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#bd9e91",
-    "group": "Оранжевые",
-    "marker": "630"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#d2c6a9",
-    "group": "Телесные",
-    "marker": "BR-702"
+    "group": "Телесные"
    },
    {
     "code": "9",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "a",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "c",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "e",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "i",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#b9bdc2",
-    "group": "Серые",
-    "marker": "804"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#a18577",
-    "group": "Коричневые",
-    "marker": "754"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#945836",
-    "group": "Коричневые",
-    "marker": "DS-185"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "x",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    }
   ],
   "4": [
@@ -5694,170 +4785,142 @@
    {
     "code": "2",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "3",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "4",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#ba8850",
-    "group": "Коричневые",
-    "marker": "DS-182"
+    "group": "Коричневые"
    },
    {
     "code": "c",
     "hex": "#9c6339",
-    "group": "Коричневые",
-    "marker": "DS-186"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "i",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#f17e91",
-    "group": "Красные",
-    "marker": "612"
+    "group": "Красные"
    },
    {
     "code": "s",
     "hex": "#faccd3",
-    "group": "Красные",
-    "marker": "723"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#bd528e",
-    "group": "Розовые",
-    "marker": "606"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#9b543e",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#6b7435",
-    "group": "Жёлтые",
-    "marker": "793"
+    "group": "Жёлтые"
    },
    {
     "code": "и",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#4d5129",
-    "group": "Жёлтые",
-    "marker": "790"
+    "group": "Жёлтые"
    },
    {
     "code": "н",
     "hex": "#8d8a3b",
-    "group": "Жёлтые",
-    "marker": "788"
+    "group": "Жёлтые"
    }
   ],
   "41": [
@@ -5869,182 +4932,152 @@
    {
     "code": "2",
     "hex": "#1f5149",
-    "group": "Бирюзовые",
-    "marker": "800"
+    "group": "Бирюзовые"
    },
    {
     "code": "3",
     "hex": "#18352e",
-    "group": "Чёрные",
-    "marker": "795"
+    "group": "Чёрные"
    },
    {
     "code": "4",
     "hex": "#173e41",
-    "group": "Бирюзовые",
-    "marker": "797"
+    "group": "Бирюзовые"
    },
    {
     "code": "5",
     "hex": "#598140",
-    "group": "Зелёные",
-    "marker": "634"
+    "group": "Зелёные"
    },
    {
     "code": "6",
     "hex": "#72ac4d",
-    "group": "Зелёные",
-    "marker": "687"
+    "group": "Зелёные"
    },
    {
     "code": "7",
     "hex": "#232e25",
-    "group": "Зелёные",
-    "marker": "791"
+    "group": "Зелёные"
    },
    {
     "code": "8",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "9",
     "hex": "#68b971",
-    "group": "Зелёные",
-    "marker": "614"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#4eb3a4",
-    "group": "Бирюзовые",
-    "marker": "602"
+    "group": "Бирюзовые"
    },
    {
     "code": "a",
     "hex": "#45392d",
-    "group": "Коричневые",
-    "marker": "BR-708"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#72c59a",
-    "group": "Зелёные",
-    "marker": "685"
+    "group": "Зелёные"
    },
    {
     "code": "c",
     "hex": "#256537",
-    "group": "Зелёные",
-    "marker": "794"
+    "group": "Зелёные"
    },
    {
     "code": "d",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "e",
     "hex": "#379eba",
-    "group": "Бирюзовые",
-    "marker": "722"
+    "group": "Бирюзовые"
    },
    {
     "code": "i",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "p",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#bfd95d",
-    "group": "Зелёные",
-    "marker": "727"
+    "group": "Зелёные"
    },
    {
     "code": "s",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "u",
     "hex": "#2d7065",
-    "group": "Бирюзовые",
-    "marker": "609"
+    "group": "Бирюзовые"
    },
    {
     "code": "v",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#3c8d6b",
-    "group": "Зелёные",
-    "marker": "728"
+    "group": "Зелёные"
    },
    {
     "code": "z",
     "hex": "#9b543f",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#51a46c",
-    "group": "Зелёные",
-    "marker": "668"
+    "group": "Зелёные"
    },
    {
     "code": "к",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "н",
     "hex": "#f6905f",
-    "group": "Оранжевые",
-    "marker": "663"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#a4d6ac",
-    "group": "Зелёные",
-    "marker": "627"
+    "group": "Зелёные"
    },
    {
     "code": "ч",
     "hex": "#f58f8d",
-    "group": "Красные",
-    "marker": "677"
+    "group": "Красные"
    }
   ],
   "42": [
@@ -6056,146 +5089,122 @@
    {
     "code": "2",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "3",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "4",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#2d5b92",
-    "group": "Синие",
-    "marker": "636"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "a",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "b",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "d",
     "hex": "#427db4",
-    "group": "Синие",
-    "marker": "823"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "n",
     "hex": "#e8cfa1",
-    "group": "Телесные",
-    "marker": "BR-701"
+    "group": "Телесные"
    },
    {
     "code": "p",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "u",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "v",
     "hex": "#d9b8ce",
-    "group": "Розовые",
-    "marker": "734"
+    "group": "Розовые"
    },
    {
     "code": "x",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "y",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    }
   ],
   "43": [
@@ -6207,188 +5216,157 @@
    {
     "code": "2",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "4",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "5",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#9b543f",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#f4a132",
-    "group": "Оранжевые",
-    "marker": "786"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "b",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "c",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "d",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "q",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "r",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "x",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "y",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#f7ef6a",
-    "group": "Жёлтые",
-    "marker": "765"
+    "group": "Жёлтые"
    },
    {
     "code": "н",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#f17e91",
-    "group": "Красные",
-    "marker": "612"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "э",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    }
   ],
   "44": [
@@ -6400,188 +5378,157 @@
    {
     "code": "2",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "4",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "5",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#9b543f",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#f4a132",
-    "group": "Оранжевые",
-    "marker": "786"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "b",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "c",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "d",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "q",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "r",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "x",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "y",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#f7ef6a",
-    "group": "Жёлтые",
-    "marker": "765"
+    "group": "Жёлтые"
    },
    {
     "code": "н",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#f17e91",
-    "group": "Красные",
-    "marker": "612"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "э",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    }
   ],
   "45": [
@@ -6593,170 +5540,142 @@
    {
     "code": "2",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "6",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "7",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "8",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "0",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#175879",
-    "group": "Синие",
-    "marker": "798"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "d",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "i",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "p",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "q",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "u",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#d8d7b9",
-    "group": "Жёлтые",
-    "marker": "646"
+    "group": "Жёлтые"
    },
    {
     "code": "x",
     "hex": "#9b543f",
-    "group": "Красные",
-    "marker": "672"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#c6ba91",
-    "group": "Жёлтые",
-    "marker": "638"
+    "group": "Жёлтые"
    },
    {
     "code": "z",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "и",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#3667b1",
-    "group": "Синие",
-    "marker": "650"
+    "group": "Синие"
    },
    {
     "code": "н",
     "hex": "#ee6d73",
-    "group": "Красные",
-    "marker": "PC-806"
+    "group": "Красные"
    }
   ],
   "46": [
@@ -6768,182 +5687,152 @@
    {
     "code": "2",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "5",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "7",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#d8d7b9",
-    "group": "Жёлтые",
-    "marker": "646"
+    "group": "Жёлтые"
    },
    {
     "code": "0",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "a",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "b",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "d",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "i",
     "hex": "#b9bdc2",
-    "group": "Серые",
-    "marker": "804"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#823f4e",
-    "group": "Красные",
-    "marker": "705"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "q",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#61c8d2",
-    "group": "Бирюзовые",
-    "marker": "819"
+    "group": "Бирюзовые"
    },
    {
     "code": "s",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#f27174",
-    "group": "Красные",
-    "marker": "710"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "z",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "н",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "т",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "ч",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    }
   ],
   "47": [
@@ -6955,158 +5844,132 @@
    {
     "code": "2",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "3",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "8",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#2f2c5e",
-    "group": "Синие",
-    "marker": "607"
+    "group": "Синие"
    },
    {
     "code": "0",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#f2b181",
-    "group": "Оранжевые",
-    "marker": "CS-145"
+    "group": "Оранжевые"
    },
    {
     "code": "e",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#bd9f91",
-    "group": "Оранжевые",
-    "marker": "630"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#fff45c",
-    "group": "Жёлтые",
-    "marker": "603"
+    "group": "Жёлтые"
    },
    {
     "code": "s",
     "hex": "#b48933",
-    "group": "Оранжевые",
-    "marker": "817"
+    "group": "Оранжевые"
    },
    {
     "code": "u",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#886fb1",
-    "group": "Фиолетовые",
-    "marker": "623"
+    "group": "Фиолетовые"
    },
    {
     "code": "x",
     "hex": "#ccd6b4",
-    "group": "Зелёные",
-    "marker": "707"
+    "group": "Зелёные"
    },
    {
     "code": "y",
     "hex": "#f6905f",
-    "group": "Оранжевые",
-    "marker": "663"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    }
   ],
   "48": [
@@ -7118,182 +5981,152 @@
    {
     "code": "2",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "8",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "0",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "c",
     "hex": "#577f87",
-    "group": "Бирюзовые",
-    "marker": "767"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#85a599",
-    "group": "Зелёные",
-    "marker": "690"
+    "group": "Зелёные"
    },
    {
     "code": "e",
     "hex": "#adb6ba",
-    "group": "Серые",
-    "marker": "GB-402"
+    "group": "Серые"
    },
    {
     "code": "i",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "n",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "p",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "q",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "s",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "u",
     "hex": "#a9c2a1",
-    "group": "Зелёные",
-    "marker": "775"
+    "group": "Зелёные"
    },
    {
     "code": "v",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#491f25",
-    "group": "Красные",
-    "marker": "769"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "z",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#c3bfac",
-    "group": "Жёлтые",
-    "marker": "853"
+    "group": "Жёлтые"
    },
    {
     "code": "к",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    },
    {
     "code": "н",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "т",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "ч",
     "hex": "#bd528e",
-    "group": "Розовые",
-    "marker": "606"
+    "group": "Розовые"
    }
   ],
   "49": [
@@ -7305,176 +6138,147 @@
    {
     "code": "2",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "3",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#94d2bb",
-    "group": "Зелёные",
-    "marker": "737"
+    "group": "Зелёные"
    },
    {
     "code": "5",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "6",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "7",
     "hex": "#9d8a9d",
-    "group": "Серые",
-    "marker": "773"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "9",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#adb6ba",
-    "group": "Серые",
-    "marker": "GB-402"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#df663e",
-    "group": "Красные",
-    "marker": "785"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#577f87",
-    "group": "Бирюзовые",
-    "marker": "767"
+    "group": "Бирюзовые"
    },
    {
     "code": "e",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "i",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#575e65",
-    "group": "Серые",
-    "marker": "750"
+    "group": "Серые"
    },
    {
     "code": "p",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#d3c3ac",
-    "group": "Телесные",
-    "marker": "753"
+    "group": "Телесные"
    },
    {
     "code": "u",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#d5838b",
-    "group": "Красные",
-    "marker": "772"
+    "group": "Красные"
    },
    {
     "code": "x",
     "hex": "#f4b9c5",
-    "group": "Красные",
-    "marker": "873"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "z",
     "hex": "#664b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "и",
     "hex": "#e17744",
-    "group": "Оранжевые",
-    "marker": "631"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#ab4c33",
-    "group": "Красные",
-    "marker": "784"
+    "group": "Красные"
    },
    {
     "code": "н",
     "hex": "#57729f",
-    "group": "Синие",
-    "marker": "749"
+    "group": "Синие"
    },
    {
     "code": "т",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    }
   ],
   "5": [
@@ -7486,152 +6290,127 @@
    {
     "code": "2",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#575e65",
-    "group": "Серые",
-    "marker": "750"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "7",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "9",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "a",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "d",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "e",
     "hex": "#ad664c",
-    "group": "Красные",
-    "marker": "CS-149"
+    "group": "Красные"
    },
    {
     "code": "i",
     "hex": "#b3824f",
-    "group": "Коричневые",
-    "marker": "644"
+    "group": "Коричневые"
    },
    {
     "code": "n",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "p",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "q",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "u",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "v",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "x",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "y",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "z",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    }
   ],
   "50": [
@@ -7643,188 +6422,157 @@
    {
     "code": "2",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "3",
     "hex": "#57729f",
-    "group": "Синие",
-    "marker": "749"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#d4ded3",
-    "group": "Зелёные",
-    "marker": "736"
+    "group": "Зелёные"
    },
    {
     "code": "5",
     "hex": "#b9bdc2",
-    "group": "Серые",
-    "marker": "804"
+    "group": "Серые"
    },
    {
     "code": "6",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "7",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "8",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#0c142e",
-    "group": "Чёрные",
-    "marker": "764"
+    "group": "Чёрные"
    },
    {
     "code": "0",
     "hex": "#45392d",
-    "group": "Коричневые",
-    "marker": "BR-708"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "b",
     "hex": "#2a4738",
-    "group": "Зелёные",
-    "marker": "796"
+    "group": "Зелёные"
    },
    {
     "code": "c",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "d",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "i",
     "hex": "#adb6ba",
-    "group": "Серые",
-    "marker": "GB-402"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "p",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "q",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#78b662",
-    "group": "Зелёные",
-    "marker": "665"
+    "group": "Зелёные"
    },
    {
     "code": "s",
     "hex": "#df707f",
-    "group": "Красные",
-    "marker": "711"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "x",
     "hex": "#575e65",
-    "group": "Серые",
-    "marker": "750"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#bae1d4",
-    "group": "Бирюзовые",
-    "marker": "818"
+    "group": "Бирюзовые"
    },
    {
     "code": "z",
     "hex": "#232e25",
-    "group": "Зелёные",
-    "marker": "791"
+    "group": "Зелёные"
    },
    {
     "code": "и",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "к",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "н",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "ч",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "э",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    }
   ],
   "51": [
@@ -7836,182 +6584,152 @@
    {
     "code": "2",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "3",
     "hex": "#7ba8b9",
-    "group": "Бирюзовые",
-    "marker": "681"
+    "group": "Бирюзовые"
    },
    {
     "code": "4",
     "hex": "#a14654",
-    "group": "Красные",
-    "marker": "PC-808"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "7",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#1b4561",
-    "group": "Синие",
-    "marker": "774"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#0c142e",
-    "group": "Чёрные",
-    "marker": "764"
+    "group": "Чёрные"
    },
    {
     "code": "a",
     "hex": "#9a8067",
-    "group": "Коричневые",
-    "marker": "758"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#a5ddec",
-    "group": "Бирюзовые",
-    "marker": "821"
+    "group": "Бирюзовые"
    },
    {
     "code": "d",
     "hex": "#d2c6a9",
-    "group": "Телесные",
-    "marker": "BR-702"
+    "group": "Телесные"
    },
    {
     "code": "e",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "i",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "n",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "p",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "q",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "r",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "s",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "u",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "v",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "x",
     "hex": "#ceb789",
-    "group": "Оранжевые",
-    "marker": "731"
+    "group": "Оранжевые"
    },
    {
     "code": "y",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "z",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "к",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "н",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "т",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#9a6142",
-    "group": "Коричневые",
-    "marker": "BR-707"
+    "group": "Коричневые"
    }
   ],
   "52": [
@@ -8023,116 +6741,97 @@
    {
     "code": "2",
     "hex": "#210208",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#f2b181",
-    "group": "Оранжевые",
-    "marker": "CS-145"
+    "group": "Оранжевые"
    },
    {
     "code": "4",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "7",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "8",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#9c4345",
-    "group": "Красные",
-    "marker": "674"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "a",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "b",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "c",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "d",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "e",
     "hex": "#282b2c",
-    "group": "Чёрные",
-    "marker": "807"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "n",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "p",
     "hex": "#ebc2af",
-    "group": "Телесные",
-    "marker": "CS-144"
+    "group": "Телесные"
    },
    {
     "code": "q",
     "hex": "#f4a132",
-    "group": "Оранжевые",
-    "marker": "786"
+    "group": "Оранжевые"
    },
    {
     "code": "r",
     "hex": "#fff067",
-    "group": "Жёлтые",
-    "marker": "777"
+    "group": "Жёлтые"
    }
   ],
   "53": [
@@ -8144,176 +6843,147 @@
    {
     "code": "2",
     "hex": "#505794",
-    "group": "Синие",
-    "marker": "828"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#412c3f",
-    "group": "Розовые",
-    "marker": "808"
+    "group": "Розовые"
    },
    {
     "code": "4",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "5",
     "hex": "#2f2c5e",
-    "group": "Синие",
-    "marker": "607"
+    "group": "Синие"
    },
    {
     "code": "6",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#967ab8",
-    "group": "Фиолетовые",
-    "marker": "699"
+    "group": "Фиолетовые"
    },
    {
     "code": "8",
     "hex": "#5952a3",
-    "group": "Синие",
-    "marker": "742"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#ffe3b7",
-    "group": "Оранжевые",
-    "marker": "CS-505"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#f5c58d",
-    "group": "Оранжевые",
-    "marker": "CS-504"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "c",
     "hex": "#bd528e",
-    "group": "Розовые",
-    "marker": "606"
+    "group": "Розовые"
    },
    {
     "code": "d",
     "hex": "#3179aa",
-    "group": "Синие",
-    "marker": "616"
+    "group": "Синие"
    },
    {
     "code": "e",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "i",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "n",
     "hex": "#51a46c",
-    "group": "Зелёные",
-    "marker": "668"
+    "group": "Зелёные"
    },
    {
     "code": "p",
     "hex": "#b7bdb3",
-    "group": "Серые",
-    "marker": "686"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#703529",
-    "group": "Красные",
-    "marker": "DS-184"
+    "group": "Красные"
    },
    {
     "code": "r",
     "hex": "#366a39",
-    "group": "Зелёные",
-    "marker": "676"
+    "group": "Зелёные"
    },
    {
     "code": "s",
     "hex": "#3b9ec1",
-    "group": "Бирюзовые",
-    "marker": "820"
+    "group": "Бирюзовые"
    },
    {
     "code": "u",
     "hex": "#f38cb6",
-    "group": "Розовые",
-    "marker": "655"
+    "group": "Розовые"
    },
    {
     "code": "v",
     "hex": "#3c8d6b",
-    "group": "Зелёные",
-    "marker": "728"
+    "group": "Зелёные"
    },
    {
     "code": "x",
     "hex": "#886fb1",
-    "group": "Фиолетовые",
-    "marker": "623"
+    "group": "Фиолетовые"
    },
    {
     "code": "y",
     "hex": "#72c59a",
-    "group": "Зелёные",
-    "marker": "685"
+    "group": "Зелёные"
    },
    {
     "code": "z",
     "hex": "#734788",
-    "group": "Фиолетовые",
-    "marker": "832"
+    "group": "Фиолетовые"
    },
    {
     "code": "и",
     "hex": "#f89e58",
-    "group": "Оранжевые",
-    "marker": "725"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "н",
     "hex": "#df663e",
-    "group": "Красные",
-    "marker": "785"
+    "group": "Красные"
    },
    {
     "code": "т",
     "hex": "#ac9bcb",
-    "group": "Фиолетовые",
-    "marker": "698"
+    "group": "Фиолетовые"
    }
   ],
   "6": [
@@ -8325,116 +6995,97 @@
    {
     "code": "2",
     "hex": "#5387a8",
-    "group": "Синие",
-    "marker": "748"
+    "group": "Синие"
    },
    {
     "code": "3",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "4",
     "hex": "#3c4046",
-    "group": "Серые",
-    "marker": "GB-404"
+    "group": "Серые"
    },
    {
     "code": "5",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "6",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "8",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "9",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "0",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#bd9e91",
-    "group": "Оранжевые",
-    "marker": "630"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#583d37",
-    "group": "Красные",
-    "marker": "620"
+    "group": "Красные"
    },
    {
     "code": "d",
     "hex": "#8c6048",
-    "group": "Коричневые",
-    "marker": "639"
+    "group": "Коричневые"
    },
    {
     "code": "e",
     "hex": "#39262c",
-    "group": "Розовые",
-    "marker": "776"
+    "group": "Розовые"
    },
    {
     "code": "i",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "n",
     "hex": "#d1c3b7",
-    "group": "Телесные",
-    "marker": "771"
+    "group": "Телесные"
    },
    {
     "code": "p",
     "hex": "#a18577",
-    "group": "Коричневые",
-    "marker": "754"
+    "group": "Коричневые"
    },
    {
     "code": "q",
     "hex": "#b1ac8f",
-    "group": "Жёлтые",
-    "marker": "GB-408"
+    "group": "Жёлтые"
    },
    {
     "code": "r",
     "hex": "#f2b181",
-    "group": "Оранжевые",
-    "marker": "CS-145"
+    "group": "Оранжевые"
    }
   ],
   "7": [
@@ -8446,176 +7097,147 @@
    {
     "code": "2",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#2d3546",
-    "group": "Синие",
-    "marker": "806"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "5",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "6",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "7",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "8",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#d2c6a9",
-    "group": "Телесные",
-    "marker": "BR-702"
+    "group": "Телесные"
    },
    {
     "code": "0",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    },
    {
     "code": "a",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#334652",
-    "group": "Синие",
-    "marker": "693"
+    "group": "Синие"
    },
    {
     "code": "c",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "d",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "e",
     "hex": "#352c26",
-    "group": "Коричневые",
-    "marker": "BR-709"
+    "group": "Коричневые"
    },
    {
     "code": "i",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "n",
     "hex": "#b1ac8f",
-    "group": "Жёлтые",
-    "marker": "GB-408"
+    "group": "Жёлтые"
    },
    {
     "code": "p",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#9c6339",
-    "group": "Коричневые",
-    "marker": "DS-186"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#4c423d",
-    "group": "Серые",
-    "marker": "709"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#381821",
-    "group": "Чёрные",
-    "marker": "779"
+    "group": "Чёрные"
    },
    {
     "code": "v",
     "hex": "#696056",
-    "group": "Серые",
-    "marker": "759"
+    "group": "Серые"
    },
    {
     "code": "x",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "y",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "z",
     "hex": "#e3b951",
-    "group": "Оранжевые",
-    "marker": "656"
+    "group": "Оранжевые"
    },
    {
     "code": "и",
     "hex": "#ffedb9",
-    "group": "Оранжевые",
-    "marker": "CS-503"
+    "group": "Оранжевые"
    },
    {
     "code": "к",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "н",
     "hex": "#fdbb57",
-    "group": "Оранжевые",
-    "marker": "802"
+    "group": "Оранжевые"
    },
    {
     "code": "т",
     "hex": "#e39d60",
-    "group": "Оранжевые",
-    "marker": "618"
+    "group": "Оранжевые"
    }
   ],
   "8": [
@@ -8627,134 +7249,112 @@
    {
     "code": "2",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "3",
     "hex": "#4a382e",
-    "group": "Коричневые",
-    "marker": "708"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#462152",
-    "group": "Фиолетовые",
-    "marker": "778"
+    "group": "Фиолетовые"
    },
    {
     "code": "5",
     "hex": "#976d75",
-    "group": "Красные",
-    "marker": "770"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#2c6d72",
-    "group": "Бирюзовые",
-    "marker": "695"
+    "group": "Бирюзовые"
    },
    {
     "code": "7",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#9a97b2",
-    "group": "Синие",
-    "marker": "826"
+    "group": "Синие"
    },
    {
     "code": "9",
     "hex": "#6b698c",
-    "group": "Синие",
-    "marker": "827"
+    "group": "Синие"
    },
    {
     "code": "0",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "c",
     "hex": "#494d4f",
-    "group": "Серые",
-    "marker": "805"
+    "group": "Серые"
    },
    {
     "code": "d",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "e",
     "hex": "#544c46",
-    "group": "Серые",
-    "marker": "GB-406"
+    "group": "Серые"
    },
    {
     "code": "i",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "n",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "p",
     "hex": "#2c2f33",
-    "group": "Серые",
-    "marker": "680"
+    "group": "Серые"
    },
    {
     "code": "q",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "r",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "s",
     "hex": "#8e988e",
-    "group": "Серые",
-    "marker": "GB-403"
+    "group": "Серые"
    },
    {
     "code": "u",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#5e7594",
-    "group": "Синие",
-    "marker": "747"
+    "group": "Синие"
    }
   ],
   "9": [
@@ -8766,188 +7366,157 @@
    {
     "code": "2",
     "hex": "#0c142e",
-    "group": "Чёрные",
-    "marker": "764"
+    "group": "Чёрные"
    },
    {
     "code": "3",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "4",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "5",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    },
    {
     "code": "6",
     "hex": "#2b505a",
-    "group": "Бирюзовые",
-    "marker": "694"
+    "group": "Бирюзовые"
    },
    {
     "code": "7",
     "hex": "#102f44",
-    "group": "Синие",
-    "marker": "688"
+    "group": "Синие"
    },
    {
     "code": "8",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "9",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "0",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "a",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "b",
     "hex": "#504a40",
-    "group": "Серые",
-    "marker": "679"
+    "group": "Серые"
    },
    {
     "code": "c",
     "hex": "#30241f",
-    "group": "Чёрные",
-    "marker": "DS-189"
+    "group": "Чёрные"
    },
    {
     "code": "d",
     "hex": "#173e41",
-    "group": "Бирюзовые",
-    "marker": "797"
+    "group": "Бирюзовые"
    },
    {
     "code": "e",
     "hex": "#2f3262",
-    "group": "Синие",
-    "marker": "673"
+    "group": "Синие"
    },
    {
     "code": "i",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "n",
     "hex": "#bae1d4",
-    "group": "Бирюзовые",
-    "marker": "818"
+    "group": "Бирюзовые"
    },
    {
     "code": "p",
     "hex": "#9fc0c1",
-    "group": "Бирюзовые",
-    "marker": "768"
+    "group": "Бирюзовые"
    },
    {
     "code": "q",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "r",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "s",
     "hex": "#a9c2a1",
-    "group": "Зелёные",
-    "marker": "775"
+    "group": "Зелёные"
    },
    {
     "code": "u",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "v",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "x",
     "hex": "#575e65",
-    "group": "Серые",
-    "marker": "750"
+    "group": "Серые"
    },
    {
     "code": "y",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "z",
     "hex": "#e29784",
-    "group": "Красные",
-    "marker": "CS-147"
+    "group": "Красные"
    },
    {
     "code": "и",
     "hex": "#d2d3c2",
-    "group": "Жёлтые",
-    "marker": "801"
+    "group": "Жёлтые"
    },
    {
     "code": "к",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "н",
     "hex": "#8c7359",
-    "group": "Коричневые",
-    "marker": "BR-706"
+    "group": "Коричневые"
    },
    {
     "code": "т",
     "hex": "#cc7260",
-    "group": "Красные",
-    "marker": "619"
+    "group": "Красные"
    },
    {
     "code": "ч",
     "hex": "#54c9f4",
-    "group": "Бирюзовые",
-    "marker": "822"
+    "group": "Бирюзовые"
    },
    {
     "code": "э",
     "hex": "#448fcc",
-    "group": "Синие",
-    "marker": "601"
+    "group": "Синие"
    }
   ],
   "10": [
@@ -8959,176 +7528,147 @@
    {
     "code": "2",
     "hex": "#ffd392",
-    "group": "Оранжевые",
-    "marker": "684"
+    "group": "Оранжевые"
    },
    {
     "code": "3",
     "hex": "#654b33",
-    "group": "Коричневые",
-    "marker": "643"
+    "group": "Коричневые"
    },
    {
     "code": "4",
     "hex": "#dea669",
-    "group": "Оранжевые",
-    "marker": "DS-181"
+    "group": "Оранжевые"
    },
    {
     "code": "5",
     "hex": "#5b1a22",
-    "group": "Красные",
-    "marker": "R755"
+    "group": "Красные"
    },
    {
     "code": "6",
     "hex": "#d59671",
-    "group": "Оранжевые",
-    "marker": "755"
+    "group": "Оранжевые"
    },
    {
     "code": "7",
     "hex": "#845b3f",
-    "group": "Коричневые",
-    "marker": "DS-187"
+    "group": "Коричневые"
    },
    {
     "code": "8",
     "hex": "#9c7e55",
-    "group": "Коричневые",
-    "marker": "757"
+    "group": "Коричневые"
    },
    {
     "code": "9",
     "hex": "#483325",
-    "group": "Коричневые",
-    "marker": "DS-188"
+    "group": "Коричневые"
    },
    {
     "code": "0",
     "hex": "#c3af8c",
-    "group": "Оранжевые",
-    "marker": "BR-703"
+    "group": "Оранжевые"
    },
    {
     "code": "a",
     "hex": "#c39c43",
-    "group": "Оранжевые",
-    "marker": "815"
+    "group": "Оранжевые"
    },
    {
     "code": "b",
     "hex": "#fcdaaf",
-    "group": "Оранжевые",
-    "marker": "724"
+    "group": "Оранжевые"
    },
    {
     "code": "c",
     "hex": "#d03d38",
-    "group": "Красные",
-    "marker": "664"
+    "group": "Красные"
    },
    {
     "code": "d",
     "hex": "#e8b48b",
-    "group": "Телесные",
-    "marker": "654"
+    "group": "Телесные"
    },
    {
     "code": "e",
     "hex": "#ffd289",
-    "group": "Оранжевые",
-    "marker": "702"
+    "group": "Оранжевые"
    },
    {
     "code": "i",
     "hex": "#1c2947",
-    "group": "Синие",
-    "marker": "746"
+    "group": "Синие"
    },
    {
     "code": "n",
     "hex": "#31467d",
-    "group": "Синие",
-    "marker": "617"
+    "group": "Синие"
    },
    {
     "code": "p",
     "hex": "#e4465b",
-    "group": "Красные",
-    "marker": "714"
+    "group": "Красные"
    },
    {
     "code": "q",
     "hex": "#797062",
-    "group": "Серые",
-    "marker": "GB-407"
+    "group": "Серые"
    },
    {
     "code": "r",
     "hex": "#ccccc4",
-    "group": "Серые",
-    "marker": "803"
+    "group": "Серые"
    },
    {
     "code": "s",
     "hex": "#802e39",
-    "group": "Красные",
-    "marker": "781"
+    "group": "Красные"
    },
    {
     "code": "u",
     "hex": "#896a2b",
-    "group": "Коричневые",
-    "marker": "816"
+    "group": "Коричневые"
    },
    {
     "code": "v",
     "hex": "#5e364c",
-    "group": "Розовые",
-    "marker": "675"
+    "group": "Розовые"
    },
    {
     "code": "x",
     "hex": "#3f306b",
-    "group": "Фиолетовые",
-    "marker": "613"
+    "group": "Фиолетовые"
    },
    {
     "code": "y",
     "hex": "#967ab8",
-    "group": "Фиолетовые",
-    "marker": "699"
+    "group": "Фиолетовые"
    },
    {
     "code": "z",
     "hex": "#92a3a1",
-    "group": "Серые",
-    "marker": "610"
+    "group": "Серые"
    },
    {
     "code": "и",
     "hex": "#5d6450",
-    "group": "Серые",
-    "marker": "642"
+    "group": "Серые"
    },
    {
     "code": "к",
     "hex": "#a65f74",
-    "group": "Розовые",
-    "marker": "739"
+    "group": "Розовые"
    },
    {
     "code": "н",
     "hex": "#b2755d",
-    "group": "Коричневые",
-    "marker": "756"
+    "group": "Коричневые"
    },
    {
     "code": "т",
     "hex": "#829da2",
-    "group": "Бирюзовые",
-    "marker": "633"
+    "group": "Бирюзовые"
    }
   ]
  },
