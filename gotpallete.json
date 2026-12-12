@@ -4931,6 +4931,878 @@
     "SG",
     "YE"
    ]
+  },
+  {
+   "id": "languo_plus",
+   "name": "Languo Plus",
+   "type": "pen",
+   "series": [],
+   "colors": [
+    {
+     "code": "BG-902",
+     "hex": "#e7d851",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-903",
+     "hex": "#e7cd66",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-904",
+     "hex": "#e78b61",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-906",
+     "hex": "#de2e34",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-907",
+     "hex": "#833032",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-909",
+     "hex": "#824734",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-801",
+     "hex": "#d9e7c5",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-803",
+     "hex": "#84cb9a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-804",
+     "hex": "#a7bf5e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-805",
+     "hex": "#8cb042",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-807",
+     "hex": "#18754c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-809",
+     "hex": "#2f614c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-701",
+     "hex": "#96d6c6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-702",
+     "hex": "#46acad",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-704",
+     "hex": "#80cad1",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-705",
+     "hex": "#43a8c2",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-707",
+     "hex": "#0d4972",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-709",
+     "hex": "#003168",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-501",
+     "hex": "#a28dc1",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-502",
+     "hex": "#c279c6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-503",
+     "hex": "#8062be",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-505",
+     "hex": "#3e579e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-506",
+     "hex": "#993ea6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-508",
+     "hex": "#db5dad",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-601",
+     "hex": "#e6e3d9",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-602",
+     "hex": "#e8d3c2",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-603",
+     "hex": "#e8dec1",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-604",
+     "hex": "#e8dbbc",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-606",
+     "hex": "#e8c9ab",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-609",
+     "hex": "#b8765b",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-111",
+     "hex": "#e7e7e7",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-112",
+     "hex": "#d5d7c9",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-113",
+     "hex": "#a1a69c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-114",
+     "hex": "#6c7676",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-116",
+     "hex": "#3b4448",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-117",
+     "hex": "#010303",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-121",
+     "hex": "#e8cfcb",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-122",
+     "hex": "#e6afb6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-124",
+     "hex": "#e5789e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-125",
+     "hex": "#d04b87",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-126",
+     "hex": "#e45f78",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-128",
+     "hex": "#aa4660",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-161",
+     "hex": "#e89a90",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-162",
+     "hex": "#e77572",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-164",
+     "hex": "#d82b30",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-166",
+     "hex": "#e6585d",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-167",
+     "hex": "#c45253",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-169",
+     "hex": "#b2424e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-132",
+     "hex": "#d4c9b1",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-133",
+     "hex": "#d0af94",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-135",
+     "hex": "#bb8765",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-136",
+     "hex": "#745946",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-137",
+     "hex": "#9b5540",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-139",
+     "hex": "#402c2b",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-171",
+     "hex": "#e6e263",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-173",
+     "hex": "#e7d135",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-175",
+     "hex": "#e7bc4a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-176",
+     "hex": "#e68f10",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-177",
+     "hex": "#c9921e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-178",
+     "hex": "#ba9900",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-181",
+     "hex": "#29b9a4",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-183",
+     "hex": "#a6e873",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-184",
+     "hex": "#e8e879",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-185",
+     "hex": "#e7a152",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-187",
+     "hex": "#af9ec7",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-189",
+     "hex": "#e7739a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-151",
+     "hex": "#305959",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-152",
+     "hex": "#213c42",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-154",
+     "hex": "#3b3445",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-155",
+     "hex": "#5a404f",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-157",
+     "hex": "#3e3838",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-158",
+     "hex": "#0a213e",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-191",
+     "hex": "#e8dfc6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-192",
+     "hex": "#e8d5ac",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-193",
+     "hex": "#e7c384",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-196",
+     "hex": "#e8baad",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-197",
+     "hex": "#d69a8d",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-199",
+     "hex": "#d08779",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-03",
+     "hex": "#63be88",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-204",
+     "hex": "#52b263",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-203",
+     "hex": "#6a9d45",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-304",
+     "hex": "#668750",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-303",
+     "hex": "#3b8248",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-104",
+     "hex": "#243821",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-02",
+     "hex": "#87d0cd",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-202",
+     "hex": "#44a2a2",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-102",
+     "hex": "#266a74",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-201",
+     "hex": "#688c97",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-301",
+     "hex": "#1d3f5a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-101",
+     "hex": "#1a2327",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-402",
+     "hex": "#dd9879",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-403",
+     "hex": "#dad869",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-404",
+     "hex": "#acc45a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-405",
+     "hex": "#70cad5",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-407",
+     "hex": "#d87e94",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-409",
+     "hex": "#a371be",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-201-2",
+     "hex": "#e8e8c2",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-202-2",
+     "hex": "#e4e8cd",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-203-2",
+     "hex": "#d9e3d6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-205",
+     "hex": "#e5d8d5",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-206",
+     "hex": "#e8e4cd",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-209",
+     "hex": "#e0e2d1",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-211",
+     "hex": "#bfc4b8",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-213",
+     "hex": "#88a1a0",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-214",
+     "hex": "#a6ad97",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-215",
+     "hex": "#808571",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-217",
+     "hex": "#b7ae97",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-219",
+     "hex": "#a67674",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-221",
+     "hex": "#e3a45f",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-222",
+     "hex": "#a86c4b",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-225",
+     "hex": "#ab6754",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-226",
+     "hex": "#bc6646",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-227",
+     "hex": "#8d5d3c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-229",
+     "hex": "#483522",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-232",
+     "hex": "#82c0ce",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-233",
+     "hex": "#7eabaf",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-234",
+     "hex": "#71b3a5",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-236",
+     "hex": "#007b7d",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-237",
+     "hex": "#00707d",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-238",
+     "hex": "#006d85",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-241",
+     "hex": "#cdd2a6",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-242",
+     "hex": "#b1cea4",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-243",
+     "hex": "#5fa46c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-245",
+     "hex": "#2c8b74",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-248",
+     "hex": "#43623a",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-249",
+     "hex": "#024c43",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-251",
+     "hex": "#e1d6e0",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-252",
+     "hex": "#c9bddd",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-256",
+     "hex": "#8096c3",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-257",
+     "hex": "#9594b5",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-258",
+     "hex": "#9e90bc",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-259",
+     "hex": "#716996",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-261",
+     "hex": "#cf5636",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-262",
+     "hex": "#e05547",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-263",
+     "hex": "#e45146",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-265",
+     "hex": "#e64955",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-267",
+     "hex": "#ac3935",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-269",
+     "hex": "#692424",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-271",
+     "hex": "#d1da69",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-272",
+     "hex": "#b6d15c",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-273",
+     "hex": "#69ad48",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-275",
+     "hex": "#9db040",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-276",
+     "hex": "#91a114",
+     "set": 144,
+     "src": "scanned"
+    },
+    {
+     "code": "BG-278",
+     "hex": "#108026",
+     "set": 144,
+     "src": "scanned"
+    }
+   ]
   }
  ],
  "sets": {
@@ -4943,6 +5815,9 @@
    192,
    240,
    288
+  ],
+  "languo_plus": [
+   144
   ]
  },
  "_": "amigeek.colors · palette build 2026-11 · scanned + hand-corrected + analogs unified · dvstruch"
