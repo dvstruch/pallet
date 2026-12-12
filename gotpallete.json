@@ -5419,7 +5419,7 @@
      "src": "scanned"
     },
     {
-     "code": "BG-203",
+     "code": "BG-203 зел",
      "hex": "#6a9d45",
      "set": 144,
      "src": "scanned"
@@ -5449,7 +5449,7 @@
      "src": "scanned"
     },
     {
-     "code": "BG-202",
+     "code": "BG-202 бир",
      "hex": "#44a2a2",
      "set": 144,
      "src": "scanned"
@@ -5461,7 +5461,7 @@
      "src": "scanned"
     },
     {
-     "code": "BG-201",
+     "code": "BG-201 гол",
      "hex": "#688c97",
      "set": 144,
      "src": "scanned"
@@ -5515,19 +5515,19 @@
      "src": "scanned"
     },
     {
-     "code": "BG-201-2",
+     "code": "BG-201 жел",
      "hex": "#e8e8c2",
      "set": 144,
      "src": "scanned"
     },
     {
-     "code": "BG-202-2",
+     "code": "BG-202 крем",
      "hex": "#e4e8cd",
      "set": 144,
      "src": "scanned"
     },
     {
-     "code": "BG-203-2",
+     "code": "BG-203 св-зел",
      "hex": "#d9e3d6",
      "set": 144,
      "src": "scanned"
